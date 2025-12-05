@@ -1,5 +1,5 @@
 # Chapter 19: Father's Intervention and Late Night Revelations
-# 第二章：父亲干预与深夜启示
+# 第十九章：父亲干预与深夜启示
 
 He talked on about the thievery of the commissary department which every month increased its demands, the knavish stupidity of Jefferson Davis and the blackguardery of the Irish who were being enticed into the Yankee army by bounty money.
 

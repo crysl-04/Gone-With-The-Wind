@@ -1,5 +1,5 @@
 # Chapter 7: Frustration and Social Constraints
-# 第二章：挫折与社交限制
+# 第七章：挫折与社交限制
 
 It simply wasn't fair.
 

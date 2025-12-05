@@ -1,5 +1,5 @@
 # Chapter 11: Social Rules and Inner Rebellion
-# 第二章：社交规则与内心反抗
+# 第十一章：社交规则与内心反抗
 
 She looked hungrily at the frocks floating by, butter-yellow watered silks with garlands of rosebuds; pink satins with eighteen flounces edged with tiny black velvet ribbons; baby blue taffeta, ten yards in the skirt and foamy with cascading lace; exposed bosoms; seductive flowers.
 

@@ -1,5 +1,5 @@
 # Chapter 8: The Bazaar and Social Awakening
-# 第二章：义卖会与社交觉醒
+# 第八章：义卖会与社交觉醒
 
 We must hurry back to the Armory and get the decorating done.
 

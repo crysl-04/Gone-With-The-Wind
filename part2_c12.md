@@ -1,5 +1,5 @@
 # Chapter 12: Unexpected Encounter and Social Awkwardness
-# 第二章：意外相遇与社交尴尬
+# 第十二章：意外相遇与社交尴尬
 
 " Well, girls, " he greeted them, " it was nice of you to come.
 

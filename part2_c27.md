@@ -1,5 +1,5 @@
 # Chapter 27: Melanie's Defense and Social Consequences
-# 第二章：梅兰妮的辩护与社会后果
+# 第二十七章：梅兰妮的辩护与社会后果
 
 You mustn't ever let that scamp come into your house again" !
 

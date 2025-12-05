@@ -1,5 +1,5 @@
 # Chapter 25: Rhett's Growing Influence and Controversial Views
-# 第二章：白瑞德日益增长的影响力与争议观点
+# 第二十五章：白瑞德日益增长的影响力与争议观点
 
 But now, even the most strait laced felt that patriotism called upon them to be more broad minded.
 

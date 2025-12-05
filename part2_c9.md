@@ -1,5 +1,5 @@
 # Chapter 9: The Bazaar and Patriotism
-# 第二章：义卖会与爱国情怀
+# 第九章：义卖会与爱国情怀
 
 There was something about the tragic melody and Lorena's lost love that mingled with her own excitement and brought a lump into her throat.
 

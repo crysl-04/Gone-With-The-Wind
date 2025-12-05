@@ -1,5 +1,5 @@
 # Chapter 26: Rhett's Controversial Views and Social Ostracism
-# 第二章：白瑞德的争议观点与社会排斥
+# 第二十六章：白瑞德的争议观点与社会排斥
 
 There had already been minor scandals about those holding government contracts.
 

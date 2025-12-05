@@ -1,5 +1,5 @@
 # Chapter 17: Social Rebellion and Emotional Turmoil
-# 第二章：社交反抗与情感动荡
+# 第十七章：社交反抗与情感动荡
 
 I'm so tired of sitting at home.
 

@@ -1,5 +1,5 @@
 # Chapter 6: Social Life and Frustrations
-# 第二章：社交生活与挫折
+# 第六章：社交生活与挫折
 
 They put their own grief into the background in order to divert her.
 

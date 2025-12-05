@@ -1,5 +1,5 @@
 # Chapter 18: Parental Intervention and Social Consequences
-# 第二章：家长干预与社交后果
+# 第十八章：家长干预与社交后果
 
 Probably it was Mrs. Merriwether.
 

@@ -1,5 +1,5 @@
 # Chapter 15: Auction and Social Rebellion
-# 第二章：拍卖与社交反抗
+# 第十五章：拍卖与社交反抗
 
 I'm tired of hearing about it and I'll bet you are, too —"
 

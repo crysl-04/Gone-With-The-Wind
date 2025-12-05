@@ -1,5 +1,5 @@
 # Chapter 22: Scarlett's Reflections and Wartime Changes
-# 第二章：思嘉的反思与战时变化
+# 第二十二章：思嘉的反思与战时变化
 
 No, it wasn't exactly that he was afraid.
 

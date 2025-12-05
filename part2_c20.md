@@ -1,5 +1,5 @@
 # Chapter 20: Secret Letters and Emotional Turmoil
-# 第二章：秘密信件与情感动荡
+# 第二十章：秘密信件与情感动荡
 
 " The man is too clever with cards to be a gentleman.
 

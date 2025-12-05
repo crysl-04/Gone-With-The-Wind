@@ -1,5 +1,5 @@
 # Chapter 13: Social Tensions and Verbal Sparring
-# 第二章：社交紧张与言语交锋
+# 第十三章：社交紧张与言语交锋
 
 Oh, please God, don't let anybody else see through him, she thought with a start of terror.
 

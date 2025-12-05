@@ -1,5 +1,5 @@
 # Chapter 5: Inheritance and Adaptation
-# 第二章：继承与适应
+# 第五章：继承与适应
 
 And the stores and warehouses along the railroad track near the depot, which were part of her inheritance, had tripled in value since the war began.
 

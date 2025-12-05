@@ -1,5 +1,5 @@
 # Chapter 3: Atlanta Society
-# 第二章：亚特兰大社交界
+# 第三章：亚特兰大社交界
 
 Every hotel, boarding house and private residence was crammed with visitors who had come to be near wounded relatives in the big Atlanta hospitals.
 

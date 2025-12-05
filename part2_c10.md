@@ -1,5 +1,5 @@
 # Chapter 10: Inner Conflict and Social Isolation
-# 第二章：内心冲突与社交孤立
+# 第十章：内心冲突与社交孤立
 
 Besides, the dashing blockade runners were bringing in these very things under the Yankees' disgruntled noses, and that made the possession of them many times more thrilling.
 

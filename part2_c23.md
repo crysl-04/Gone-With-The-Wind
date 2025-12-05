@@ -1,5 +1,5 @@
 # Chapter 23: Wartime Social Life and Rhett's Influence
-# 第二章：战时社交生活与白瑞德的影响
+# 第二十三章：战时社交生活与白瑞德的影响
 
 Nor would they go through the formal and protracted courtships which good manners had prescribed before the war.
 

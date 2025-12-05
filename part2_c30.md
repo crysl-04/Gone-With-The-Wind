@@ -1,5 +1,5 @@
 # Chapter 30: The Green Bonnet and Scarlett's Vanity
-# 第二章：绿色帽子与思嘉的虚荣心
+# 第三十章：绿色帽子与思嘉的虚荣心
 
 But she knew she looked pretty even before she saw confirmation in his eyes.
 

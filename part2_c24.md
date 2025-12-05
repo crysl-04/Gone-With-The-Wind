@@ -1,5 +1,5 @@
 # Chapter 24: Rhett's Reputation and Scarlett's Frustration
-# 第二章：白瑞德的名声与思嘉的挫败
+# 第二十四章：白瑞德的名声与思嘉的挫败
 
 Aunt Pitty always felt that she needed a male protector when Rhett Butler was in the house.
 

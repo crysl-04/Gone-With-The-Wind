@@ -1,5 +1,5 @@
 # Chapter 1: Atlanta
-# 第二章：亚特兰大
+# 第一章：亚特兰大
 
 As the train carried Scarlett northward that May morning in 1862, she thought that Atlanta couldn't possibly be so boring as Charleston and Savannah had been and, in spite of her distaste for Miss Pittypat and Melanie, she looked forward with some curiosity toward seeing how the town had fared since her last visit, in the winter before the war began.
 

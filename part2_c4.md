@@ -1,5 +1,5 @@
 # Chapter 4: Atlanta Life
-# 第二章：亚特兰大生活
+# 第四章：亚特兰大生活
 
 We nurse the men and help the doctors and make bandages and clothes and when the men are well enough to leave the hospitals we take them into our homes to convalesce till they are able to go back in the army.
 

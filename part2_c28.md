@@ -1,5 +1,5 @@
 # Chapter 28: Blockade Scandals and Social Isolation
-# 第二章：封锁丑闻与社会孤立
+# 第二十八章：封锁丑闻与社会孤立
 
 Conditions in Wilmington, the chief blockade port, now that Charleston's port was practically sealed by the Yankee gunboats, had reached the proportions of an open scandal.
 

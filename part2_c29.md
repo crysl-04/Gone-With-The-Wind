@@ -1,5 +1,5 @@
 # Chapter 29: Rhett's Cynical Views and Scarlett's Internal Conflict
-# 第二章：白瑞德的愤世嫉俗与思嘉的内心冲突
+# 第二十九章：白瑞德的愤世嫉俗与思嘉的内心冲突
 
 And as for France, that weak imitation of Napoleon is far too busy establishing the French in Mexico to be bothered with us.
 

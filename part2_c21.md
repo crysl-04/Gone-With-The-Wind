@@ -1,5 +1,5 @@
 # Chapter 21: Ashley's Philosophical Reflections
-# 第二章：艾希礼的哲学思考
+# 第二十一章：艾希礼的哲学思考
 
 For, Melanie, bugles do not stir my blood nor drums entice my feet and I see too clearly that we have been betrayed, betrayed by our arrogant Southern selves, believing that one of us could whip a dozen Yankees, believing that King Cotton could rule the world.
 

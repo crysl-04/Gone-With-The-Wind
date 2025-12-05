@@ -1,5 +1,5 @@
 # Chapter 16: The Auction and Scarlett's Frustration
-# 第二章：拍卖与思嘉的挫败感
+# 第十六章：拍卖与思嘉的挫败感
 
 I'm tired of hearing about it and I'll bet you are, too —"
 
